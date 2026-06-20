@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKY MARKET</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="/frontend/assets/CSS/style.css" />
+    <link rel="shortcut icon" href="/frontend/assets/icon/Fav logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Estedad:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!----------------header-------------------->
+    <header>
+      <div class="container header-content">
+        <div class="logo">
+          <a href="/frontend/index.html"><span>SKY</span>MARKET</a>
+        </div>
+        <div class="search-box">
+          <select class="category">
+            <option>All Categories</option>
+            <option>Colorsilk</option>
+            <option>Ellips</option>
+            <option>Skin Care</option>
+            <option>Lipstick</option>
+            <option>Face</option>
+            <option>Eye</option>
+            <option>Sleek</option>
+          </select>
+          <input type="text" placeholder="Search anything..." />
+          <button class="search-btn">
+            <i class="fa fa-search" arial-hidden="true"></i>
+          </button>
+        </div>
+        <div class="header-icons">
+          <i class="fa fa-phone" arial-hidden="true"></i>
+          <h5>Hotline <br /><span>012/078/087 220 226</span></h5>
+          <a href="#"><i class="fa fa-user" arial-hidden="true"></i></a>
+          <a href="#" class="heart"
+            ><i class="fa fa-heart" arial-hidden="true"></i
+          ></a>
+          <a href="cart.html">
+            <i class="fa fa-cart-shopping" arial-hidden="true"></i
+            ><span id="cart-count" class="checkout_items">0</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <!----------------end---------------------------->
+    <!---------------navbar---------------------------->
+    <nav>
+      <div class="main_nav_container">
+        <div class="container nav-links">
+          <ul id="navbar_container">
+            <li>
+              <a class="active" href="/frontend/index.html"
+                >Home</a
+              >
+            </li>
+            <li><a href="../frontend/page/dashboard/shop.html">Shop</a></li>
+            <li><a href="../frontend/page/dashboard/blog.html">Blog</a></li>
+            <li><a href="../frontend/page/dashboard/check.html">Check</a></li>
+            <li><a href="../frontend/page/dashboard/page.html">Page</a></li>
+            <li>
+              <a href="../frontend/page/dashboard/contact.html">Contact</a>
+            </li>
+          </ul>
+          <!-- Right Side -->
+          <div class="nav-right">
+            <select>
+              <option>English</option>
+              <option>Khmer</option>
+              <option>Chinese</option>
+            </select>
+            <select>
+              <option>USD $</option>
+              <option>KHR ៛</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-----------------end--------------------------->
+
+    <!----------------categories------------------->
+    <section class="categories container">
+      <h2>Popular Categories</h2>
+      <div class="category-grid">
+        <div class="cat-card">
+          <a href="colorsilk.html"
+            ><img
+              src="https://www.revlon.ca/cdn/shop/collections/revlon-dotcom-clp-category-hero-hair-color-colorsilk-still-life-1x1_bd77e52a-e72a-4ba9-87c7-c0c1ff3f9cca.jpg?v=1750893063&width=900"
+          /></a>
+          <p>Colorsilk</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="ellips.html"
+            ><img
+              src="https://mms.img.susercontent.com/0779d5ab01afdf8685d03010e6446337"
+          /></a>
+          <p>Ellips</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="skincrare.html"
+            ><img
+              src="https://www.elizabetharden.com/cdn/shop/collections/spendmoresavemore-offerpage-mobile.jpg?v=1744745500&width=640"
+          /></a>
+          <p>Skin Care</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="lipstick.html"
+            ><img
+              src="https://www.revlon.com/cdn/shop/collections/all_lips_banner.jpg?v=1761160994&width=1280"
+          /></a>
+          <p>Lipstick</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="face.html"
+            ><img
+              src="https://api.watsons.co.th/medias/2026-R-Banner-FACE-750x452px-.jpg?context=bWFzdGVyfGltYWdlc3wyMTIzNTh8aW1hZ2UvanBlZ3xhREV6TDJneVlTOHlOekF5T0RVM056ZzBOVEkzT0M4eU1ESTJYMUl0UW1GdWJtVnlMVVpCUTBVb056VXdlRFExTW5CNEtTNXFjR2N8YjY4NDMwOWNhNDc0MTc0NGQ0N2Y4NTYwZjBmMDhlODRjZTZlNThhMGUxN2I0NGZhMTU4YjIyZTEzOWE2OTU5NQ"
+          /></a>
+          <p>Face Pack</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="eye.html"
+            ><img
+              src="https://revlon.co.in/cdn/shop/collections/EYE_1fce7b09-6871-4f8d-95dc-2edf9550bbcc.png?v=1778318689"
+          /></a>
+          <p>Eye</p>
+        </div>
+
+        <div class="cat-card">
+          <a href="sleek.html">
+            <img
+              src="https://id-test-11.slatic.net/p/d361b6ded08b94b8333167066b177d3d.jpg"
+          /></a>
+          <p>Sleek</p>
+        </div>
+      </div>
+    </section>
+    <!-----------------end----------------->
+    <!----------- product item------------------------->
+    <div class="pro-container">
+      <!------------Pro 1 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://m.media-amazon.com/images/I/51QF4mCjLQL.jpg"
+            alt="Ellips Jar"
+        /></a>
+        <div class="des">
+          <span>Ellips Jar</span>
+          <h5>Ellips Hair Vitamin Hair Treatment Bottle 95ml</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$7.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product1')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 2 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://cdn11.bigcommerce.com/s-ilgxsy4t82/images/stencil/1280x1280/products/349055/1274900/51ygqfLfiUL__72311.1754046744.jpg?c=1&imbypass=on"
+            alt="Ellips Jar"
+        /></a>
+        <div class="des">
+          <span>Ellips Jar</span>
+          <h5>Ellips Hair Treatment Vitamins 50x1ml</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$7.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product2')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 3 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://klipshop.co.uk/99081-prod_large/ellips-smooth-shiny-hair-treatment-vitamins.jpg"
+            alt="Ellips Jar"
+        /></a>
+        <div class="des">
+          <span>Ellips Jar</span>
+          <h5>Ellips Smooth & Shiny Hair Treatment Vitamins 50x1ml</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$7.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product3')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 4 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://gratizapp.com/cdn/shop/files/8819849986098_1728373839791.webp?v=1742958415&width=2048"
+            alt="Ellips Blister"
+        /></a>
+        <div class="des">
+          <span>Ellips Blister</span>
+          <h5>Ellips Treatment Nourishing Hair Vitamin 6 Blister</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product4')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 5 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://medias.watsons.co.id/publishing/WTCID-41335-side-zoom.jpg?version=1755529825"
+            alt="Ellips Blister"
+        /></a>
+        <div class="des">
+          <span>Ellips Blister</span>
+          <h5>ELLIPS, Hair Vitamin Smooth&.Shine Blister</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product5')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 6 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://gratizapp.com/cdn/shop/files/8819850051634_1728373840204.webp?v=1742958500&width=2048"
+            alt="Ellips Blister"
+        /></a>
+        <div class="des">
+          <span>Ellips Blister</span>
+          <h5>Ellips Nutri Color Hair Vitamin for Dyed Hair 6 Blister</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.00</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product6')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 7 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://cdn.myellipshaircare.com/95cec950154764e420cd487bf0919014babe9d44.webp"
+            alt="Ellips Hair Mask"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask</span>
+          <h5>Ellips | ELLIPS Hair Treatment</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$0.50</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product7')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 8 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://cdn.myellipshaircare.com/006906d55d8377f21665321f1939585aeb296343.webp"
+            alt="Ellips Hair Mask"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask</span>
+          <h5>Ellips | ELLIPS Hair Nutri Color</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$0.50</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product8')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 9 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://cdn.myellipshaircare.com/db090af2aa7949750b16e2daea5e8a64e9a6a663.webp"
+            alt="Ellips Hair Mask"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask</span>
+          <h5>Ellips | ELLIPS Hair Smooth & Shiny</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$0.50</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product9')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 10 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://bigpharmacy.com.my/cdn/shop/files/Untitled_20230705152956_810c02bc-b2ff-44c4-b621-1cc4ed0ed4ba.jpg?v=1765823163"
+            alt="Ellips Hair Mask Box"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask Box</span>
+          <h5>Ellips | ELLIPS Hair Smooth & Shiny Box</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.80</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product10')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 11 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://my-test-11.slatic.net/p/707f660f16a16955008404ea876057fd.jpg"
+            alt="Ellips Hair Mask Box"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask Box</span>
+          <h5>Ellips | ELLIPS Hair Treatment Box</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.80</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product11')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+      <!------------Pro 12 ------------------->
+      <div class="pro">
+        <a href="../frontend/page/Categories/item.html"
+          ><img
+            src="https://medias.watsons.com.my/publishing/WTCMY-38256-side-zoom.jpg?version=1718388456"
+            alt="Ellips Hair Mask Box"
+        /></a>
+        <div class="des">
+          <span>Ellips Hair Mask Box</span>
+          <h5>>Ellips | ELLIPS Hair Nutri Color Box</h5>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h4>$1.80</h4>
+        </div>
+        <a onclick="addToCart('iPhone 15 Pro', 999, 'product12')"
+          ><i class="fa fa-shopping-cart cart"></i
+        ></a>
+      </div>
+    </div>
+    <div class="brands">
+      <div class="brands-wrapper">
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/QFNfW0sFvUkQipyzV93PHbCV74tKZIrj8FDqW35y.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/fRJKqwoxDNZBjm4lvXSpTsZIKsdM5mUMEWho10c2.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/WC2y859etjizNqTIDDpVTagZUhX46O6HwBGWVDtH.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/46VCLWb5QhcbyHjhemHKEyJ49hfnPZYY99XOdnZN.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/DJB635jPZJegPHHEOkno3ZHLRrz5jyGYaNN90KLX.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/5VYtsWp67KgZGLMDTEYCQtftyaSTRjSm7wWxxpZJ.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/NEvsjLf9pghnuKTeIzZJ3T2ooWLAs19zqMAj0fx1.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/H0xL3OxxOcroqpNLtzZLpJAwXifgrDHGI4KBorem.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/M3K3cDiHEseWGa44nC2pqDZRgEROEOj0F3kazxyz.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/6HvcXpTvCFT9sx8mB7wpsdzZBoxvqulJVUCTjWDr.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/1jXCDfLHi05f5dIdXzJHn047NRSxiQDz9goa0Cg5.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/pefBpM4XRsF6ggTVzYaIOWl4SlgIEXsbUOaOwSFL.webp"
+            alt=""
+          />
+        </div>
+        <!---------- doublicate------------------>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/QFNfW0sFvUkQipyzV93PHbCV74tKZIrj8FDqW35y.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/fRJKqwoxDNZBjm4lvXSpTsZIKsdM5mUMEWho10c2.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/WC2y859etjizNqTIDDpVTagZUhX46O6HwBGWVDtH.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/46VCLWb5QhcbyHjhemHKEyJ49hfnPZYY99XOdnZN.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/DJB635jPZJegPHHEOkno3ZHLRrz5jyGYaNN90KLX.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/5VYtsWp67KgZGLMDTEYCQtftyaSTRjSm7wWxxpZJ.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/NEvsjLf9pghnuKTeIzZJ3T2ooWLAs19zqMAj0fx1.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/H0xL3OxxOcroqpNLtzZLpJAwXifgrDHGI4KBorem.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/M3K3cDiHEseWGa44nC2pqDZRgEROEOj0F3kazxyz.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/6HvcXpTvCFT9sx8mB7wpsdzZBoxvqulJVUCTjWDr.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/1jXCDfLHi05f5dIdXzJHn047NRSxiQDz9goa0Cg5.webp"
+            alt=""
+          />
+        </div>
+        <div class="brands-logo">
+          <img
+            src="https://admin.sky-market.asia/api/view-image/company_images/pefBpM4XRsF6ggTVzYaIOWl4SlgIEXsbUOaOwSFL.webp"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <!---------------end---------------------->
+   <!------------- Footer ------------------------>
+    <footer class="footer">
+
+        
+    <div class="footer-container">
+
+        <!-- Company Info -->
+        <div class="footer-section">
+            <h3>SKY MARKET</h3>
+            <p>Your trusted online marketplace for quality products and fast delivery.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="/frontend/index.html">Home</a></li>
+                <li><a href="/products">Products</a></li>
+                <li><a href="/categories">Categories</a></li>
+                <li><a href="/cart">Cart</a></li>
+                <li><a href="/contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Track Order</a></li>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="../Customer-service/PrivacyPolicy.html">Privacy Policy</a></li>
+                <li><a href="../Customer-service/TermsConditions.html">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>📍 New Link Marketing PTE. LTD.</p>
+            <p>📞 012/078/087 220 226</p>
+            <p>✉️ skymarket@newlinkmarketing.net</p>
+        </div>
+
+    </div>
+    <!-- App Section -->
+        <div class="app-section">
+            <h2>SKY MARKET EASY TO BUY SKINCARE | APP</h2>
+
+            <div class="app-buttons">
+                <a href="#" class="app-btn">
+                    <i class="fab fa-apple"></i>
+                    <div>
+                        <small>Download on the</small>
+                        <span>App Store</span>
+                    </div>
+                </a>
+
+                <a href="#" class="app-btn">
+                    <i class="fab fa-google-play"></i>
+                    <div>
+                        <small>GET IT ON</small>
+                        <span>Google Play</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/revlon/?brand_redir=275237509210320"><i class="fab fa-facebook"></i> Facebook</a>
+        <a href="https://www.telegram.com/+85587220226"><i class="fab fa-telegram"></i> Telegram</a>
+        <a href="https://www.instagram.com/revlon.cambodia?igsh=MTFhOG9jcmFwMzg3Mg=="><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://youtube.com/@revlonface2face?si=sTqXXbo3zlsOJhFY"><i class="fab fa-youtube"></i> YouTube</a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+        <p> Copyright &copy; 2026 New Link Marketing. All Rights Reserved.Powered by SUN SOVANSAMRITVARY.</p>
+    </div>
+</footer>
+    <!------------- Jquery ------------------------>
+    <script src="../frontend/assets/JS/jquery.js"></script>
+    <script src="../frontend/assets/JS/script.js"></script>
+    <!-------- end------------->
+    </div>
+  </body>
+</html>
